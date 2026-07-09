@@ -667,3 +667,7 @@ target_link_libraries(insertion_speed ${DEFAULT_LIBS})
 add_executable(cluster_insertion_speed benchmarks/cluster_insertion_speed.cpp)
 target_include_directories(cluster_insertion_speed PUBLIC benchmarks)
 target_link_libraries(cluster_insertion_speed ${DEFAULT_LIBS})
+
+add_executable(k2_vs_btree_scan_benchmark benchmarks/k2_vs_btree_scan_benchmark.cpp)
+target_include_directories(k2_vs_btree_scan_benchmark PUBLIC ${INCLUDES} third_party/tlx)
+target_link_libraries(k2_vs_btree_scan_benchmark ${BASE_LIBS})
